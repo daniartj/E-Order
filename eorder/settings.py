@@ -138,7 +138,7 @@ USE_TZ        = True
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 WHATSAPP_TOKEN    = config('WHATSAPP_TOKEN', default='')
 WHATSAPP_AKTIF    = config('WHATSAPP_AKTIF', default=False, cast=bool)
-BASE_URL          = config('BASE_URL', default='http://127.0.0.1:8000')
+BASE_URL          = config(' _URL', default='http://127.0.0.1:8000')
 VAPID_PUBLIC_KEY  = config('VAPID_PUBLIC_KEY', default='')
 VAPID_PRIVATE_KEY = config('VAPID_PRIVATE_KEY', default='')
 VAPID_CLAIMS      = {'sub': 'mailto:admin@eorder.com'}
